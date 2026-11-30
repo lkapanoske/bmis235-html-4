@@ -8,6 +8,9 @@
    Use the same font and colors you picked for your Excel menu images,
    so the menu and the pages look like one brand.
    ===================================================================== */
+importing a font for a stylistic change below 
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
 
 body {
     font-family: 'Trebuchet MS', sans-serif;
@@ -127,6 +130,7 @@ footer {
 }
 
 .blk-gallery figcaption {
+   font-family: 'Fredoka', sans-serif;
     text-align: center;
     font-size: 15px;
     margin-top: 6px;
@@ -162,4 +166,8 @@ body img.center-image {
     padding: 8px;
     background: lightblue;
     box-shadow: 0 0 15px rgba(77, 147, 217, 0.4);
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
 }

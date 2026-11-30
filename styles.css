@@ -169,5 +169,5 @@ body img.center-image {
 
 
 h1, h2, h3 {
-    font-family: 'Fredoka', sans-serif;
+    font-family: 'Fredoka', sans-serif !important;
 }

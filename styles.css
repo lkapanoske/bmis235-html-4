@@ -123,6 +123,7 @@ footer {
     object-fit: contain;
     border-radius: 10px;
     display: block;
+   border: 3px solid #4d93d9;
 }
 
 .blk-gallery figcaption {

@@ -158,15 +158,15 @@ body img.center-image {
     max-width: 450px;
     height: auto;
 }
-
 /* TREVOR'S WATER BORDER */
 .trevor-water {
-    border: 6px solid #4d93d9;
-    border-radius: 30% 70% 65% 35% / 40% 40% 60% 60%;
+    border: 8px solid lightblue !important;
+    border-radius: 25px !important;
     padding: 8px;
-    background: lightblue;
-    box-shadow: 0 0 15px rgba(77, 147, 217, 0.4);
+    box-shadow: 0 0 15px #4d93d9;
+    box-sizing: border-box;
 }
+
 
 h1, h2, h3 {
     font-family: 'Fredoka', sans-serif;

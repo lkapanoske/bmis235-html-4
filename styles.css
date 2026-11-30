@@ -133,3 +133,12 @@ footer {
 }
 .blk-table th, .blk-table td { padding: 10px 14px; border-bottom: 1px solid #dddddd; }
 .blk-table tr:nth-child(even) td { background-color: #f2f2f2; }  /* stripes */
+
+/* Center Trevor's image */
+body img.center-image {
+    display: block;
+    margin: 20px auto !important;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}

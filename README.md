@@ -1,4 +1,4 @@
-# HTML-4: YOUR SITE NAME
+# HTML-4: Lindsey's Pets
 **By:** Lindsey Kapanoske (lkapanoske)
 **Live site:** https://lkapanoske.github.io/bmis235-html-4/index.html
 

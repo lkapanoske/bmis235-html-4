@@ -171,3 +171,11 @@ body img.center-image {
 h1, h2, h3 {
     font-family: 'Fredoka', sans-serif !important;
 }
+
+.blk-card h3 {
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+}
+
+.blk-card p {
+    font-family: "Trebuchet MS", sans-serif;
+}
